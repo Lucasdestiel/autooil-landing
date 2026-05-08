@@ -1,0 +1,200 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --bg: #0b0b0b;
+  --dark: #111;
+  --text: #fff;
+  --primary: red;
+  --success: #08971e;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+
+  background: black;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.btn-whatsapp {
+  background: var(--success);
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 500px;
+  background: url('../img/oilinengine.jpeg') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero-text {
+  position: relative;
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.btn-main {
+  display: inline-block;
+  margin-top: 20px;
+  background: var(--primary);
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* PROVA SOCIAL */
+.trust {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  font-size: 14px;
+}
+
+/* BENEFÍCIOS */
+.benefits {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: var(--dark);
+  padding: 20px;
+  border: 1px solid var(--primary);
+  width: 220px;
+  text-align: center;
+}
+
+/* INFO */
+.info {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.info ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.info li {
+  margin: 10px 0;
+}
+
+/* SIMULADOR */
+.simulador {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.simulador select,
+.simulador button {
+  padding: 10px;
+  margin: 10px;
+}
+
+/* PRODUTOS */
+.produtos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.produto {
+  background: var(--dark);
+  padding: 20px;
+  border: 1px solid var(--primary);
+  width: 250px;
+}
+
+/* CTA FINAL */
+.cta-final {
+  text-align: center;
+  padding: 50px 20px;
+  background: black;
+}
+
+.cta-final a {
+  background: var(--success);
+  padding: 15px 20px;
+  display: inline-block;
+  margin-top: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .benefits,
+  .produtos {
+    flex-direction: column;
+    align-items: center;
+  }
+}

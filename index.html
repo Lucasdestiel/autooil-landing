@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoOil - Óleo Automotivo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">AUTO<span>OIL</span></div>
+  <nav>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#simulador">Descobrir óleo</a>
+  </nav>
+  <a class="btn-whatsapp"
+     href="https://wa.me/5599999999999"
+     target="_blank">
+     Falar no WhatsApp
+  </a>
+</header>
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-text">
+    <h1>EVITE DANOS NO MOTOR <span>COM O ÓLEO CERTO</span></h1>
+    <p>
+      Descubra o óleo ideal para seu carro e reduza desgaste,
+      consumo e custos de manutenção.
+    </p>
+    <a class="btn-main"
+       href="https://wa.me/5599999999999?text=Quero%20ajuda%20para%20escolher%20o%20óleo%20ideal">
+       Falar com especialista
+    </a>
+  </div>
+</section>
+<!-- PROVA SOCIAL -->
+<section class="trust">
+  <p>⭐ +1.200 motoristas atendidos</p>
+  <p>🔧 Recomendado por oficinas mecânicas</p>
+  <p>🚗 Entrega rápida em Curitiba e região</p>
+</section>
+<!-- BENEFÍCIOS -->
+<section class="benefits" id="beneficios">
+  <div class="card">🔧 Proteção contra desgaste</div>
+  <div class="card">⚡ Melhor desempenho</div>
+  <div class="card">💰 Menos consumo de combustível</div>
+  <div class="card">🛠 Evita reparos caros</div>
+</section>
+<!-- INFO -->
+<section class="info">
+  <h2>Por que o óleo certo é essencial?</h2>
+  <ul>
+    <li>Evita superaquecimento do motor</li>
+    <li>Aumenta a vida útil do veículo</li>
+    <li>Reduz atrito interno</li>
+    <li>Evita gastos com manutenção</li>
+  </ul>
+</section>
+<!-- SIMULADOR -->
+<section class="simulador" id="simulador">
+  <h2>Descubra o óleo ideal para seu carro</h2>
+  <select id="marca">
+    <option value="">Marca</option>
+    <option>Volkswagen</option>
+    <option>Fiat</option>
+    <option>Chevrolet</option>
+    <option>Ford</option>
+    <option>Toyota</option>
+    <option>Honda</option>
+  </select>
+  <select id="modelo">
+    <option value="">Modelo</option>
+  </select>
+  <button onclick="consultar()">Ver recomendação</button>
+  <p id="resultado"></p>
+</section>
+<!-- PRODUTOS -->
+<section class="produtos" id="produtos">
+  <div class="produto">
+    <h3>Sintético 5W30</h3>
+    <p>Máxima proteção para motores modernos e turbo</p>
+    <button>Quero esse</button>
+  </div>
+  <div class="produto">
+    <h3>Semissintético 10W40</h3>
+    <p>Ideal para carros com maior quilometragem</p>
+    <button>Quero esse</button>
+  </div>
+</section>
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <h2>Não sabe qual escolher?</h2>
+  <p>Fale com um especialista agora e evite erro na escolha do óleo</p>
+  <a href="https://wa.me/5599999999999">
+    Falar no WhatsApp
+  </a>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
